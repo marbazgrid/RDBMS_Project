@@ -1,0 +1,19 @@
+# version: '3.9'
+
+# services:
+
+#   mysql:
+#     image: mysql:8.0
+#     container_name: retail_mysql
+
+#     environment:
+#       MYSQL_DATABASE: retaildb
+#       MYSQL_ROOT_PASSWORD: arbaz123456
+#       MYSQL_USER: admin
+#       MYSQL_PASSWORD: arbaz123456
+
+#     ports:
+#       - "3307:3306"
+
+#     volumes:
+#       - ./schema:/docker-entrypoint-initdb.d
